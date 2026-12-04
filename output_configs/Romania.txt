@@ -1,6 +1,2 @@
-ss://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?encryption=none&fp=&host=38.79.154.181&mode=auto&path=%2F39865cd33a51&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&security=reality&sid=49d12c44b3fcce8a&sni=www.google.com&type=xhttp#REALITY|RO🇷🇴
-ss://931729a8-3c20-4841-89a1-f18dc9ce0a6f@77.74.123.168:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn3-87.vk-cdnvideo.com#RO🇷🇴
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVODN1OU9HcHZTYXRJVVc3THNXZmZy@194.68.44.42:64546#%F0%9F%87%B7%F0%9F%87%B4RO-194.68.44.42-0225
 trojan://600421cf-11d7-429f-a65b-c30397f1bc03@38.180.35.145:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=bu2.freeguard.org#RO🇷🇴
-vless://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?encryption=none&fp=&host=38.79.154.181&mode=auto&path=%2F39865cd33a51&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&security=reality&sid=49d12c44b3fcce8a&sni=www.google.com&type=xhttp#REALITY|RO🇷🇴
-vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@77.74.123.168:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn3-87.vk-cdnvideo.com#RO🇷🇴
