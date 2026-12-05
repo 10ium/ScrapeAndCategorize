@@ -1,6 +1,6 @@
 ss://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#REALITY|IE🇮🇪
-ss://YWVzLTEyOC1nY206Y1ZDZis1L2RCSTM1M1VZNFljTjNuUzA1em5zSll0TEY3@146.70.90.196:17454#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+146.70.90.196-17454+%7C+95.14ms
-ss://chacha20ietfpoly1305Og==@20.107.184.151:443#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+20.107.184.151-443+%7C+189.91ms
+ss://YWVzLTEyOC1nY206Y1ZDZis1L2RCSTM1M1VZNFljTjNuUzA1em5zSll0TEY3@146.70.90.196:17454#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+146.70.90.196-17454+%7C+68.16ms
+ss://chacha20ietfpoly1305Og==@20.107.184.151:443#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+20.107.184.151-443+%7C+170.53ms
 trojan://UX82473651@3.253.106.233:443?security=tls&sni=loved-shark.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.106.233-0196
 trojan://UX82473651@adapting-basilisk.rooster465.autos:443?security=tls&sni=adapting-basilisk.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-54.72.130.222-0183
 trojan://UX82473651@loved-shark.rooster465.autos:443?security=tls&sni=loved-shark.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.106.233-0191
