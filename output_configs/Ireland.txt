@@ -2,7 +2,9 @@ ss://0a2204e1-ff34-469d-bfa3-c0a6604e4986@83.141.71.5:443?security=reality&encry
 ss://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#REALITY|IE🇮🇪
 ss://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#REALITY|IE🇮🇪
 ss://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#REALITY|IE🇮🇪
-ss://YWVzLTEyOC1nY206Y1ZDZis1L2RCSTM1M1VZNFljTjNuUzA1em5zSll0TEY3@146.70.90.196:17454#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+146.70.90.196-17454+%7C+101.5ms
+ss://YWVzLTEyOC1nY206Y1ZDZis1L2RCSTM1M1VZNFljTjNuUzA1em5zSll0TEY3@146.70.90.196:17454#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+146.70.90.196-17454+%7C+124ms
+ss://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?security=reality&encryption=none&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ru1.cloudgran.net&sid=caee11cf164c6e6a#REALITY|IE🇮🇪
+ss://chacha20ietfpoly1305Og==@20.107.184.151:443#IE%F0%9F%87%AE%F0%9F%87%AA+%7C+20.107.184.151-443+%7C+221.09ms
 trojan://UX82473651@3.253.106.233:443?security=tls&sni=loved-shark.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.106.233-0196
 trojan://UX82473651@adapting-basilisk.rooster465.autos:443?security=tls&sni=adapting-basilisk.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-54.72.130.222-0183
 trojan://UX82473651@loved-shark.rooster465.autos:443?security=tls&sni=loved-shark.rooster465.autos#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.106.233-0191
@@ -10,3 +12,4 @@ vless://0a2204e1-ff34-469d-bfa3-c0a6604e4986@83.141.71.5:443?security=reality&en
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#REALITY|IE🇮🇪
 vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#REALITY|IE🇮🇪
 vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#REALITY|IE🇮🇪
+vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?security=reality&encryption=none&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ru1.cloudgran.net&sid=caee11cf164c6e6a#REALITY|IE🇮🇪

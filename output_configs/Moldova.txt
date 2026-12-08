@@ -1,2 +1,4 @@
 ss://7a23916f-217d-4121-af44-b6f0f9ee31a6@131.123.31.161:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
+ss://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
 vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@131.123.31.161:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
+vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
