@@ -2,7 +2,8 @@ ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQA==@211.178.105.134:6123#%F0%9F%87%B0%F0%9F%87
 ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQA==@p141.panda001.net:4652#%F0%9F%87%B0%F0%9F%87%B7KR-218.237.185.234-5173
 ss://YWVzLTI1Ni1nY206YWM5YzBhN2I=@211.174.113.172:49642#%F0%9F%87%B0%F0%9F%87%B7KR-211.174.113.172-0214
 ss://YWVzLTI1Ni1nY206YWM5YzBhN2I=@ce1fc2d8.krkt.hkssip.com:49642#%F0%9F%87%B0%F0%9F%87%B7KR-211.174.113.172-0217
-ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#KR%F0%9F%87%B0%F0%9F%87%B7+%7C+211.233.33.228-8388+%7C+132.92ms
+ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#KR%F0%9F%87%B0%F0%9F%87%B7+%7C+211.233.33.228-8388+%7C+121.5ms
+ss://a915b1d6cf284dc8e4b4e09c48c37ec0Og==@129.154.61.196:800#KR%F0%9F%87%B0%F0%9F%87%B7+%7C+129.154.61.196-800+%7C+168.91ms
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@158.247.253.243:443?allowInsecure=1&security=tls&sni=connectgraduateswithjobopeningsandgrowprofessionally.com#KR🇰🇷
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@158.247.253.243:443?sni=connectgraduateswithjobopeningsandgrowprofessionally.com&allowInsecure=1#KR🇰🇷
 trojan://600421cf-11d7-429f-a65b-c30397f1bc03@158.247.222.240:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=kr.freeguard.org#KR🇰🇷
