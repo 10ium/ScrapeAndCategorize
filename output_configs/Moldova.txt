@@ -1,2 +1,2 @@
-ss://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#REALITY|MD🇲🇩
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#REALITY|MD🇲🇩
+ss://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
+vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
