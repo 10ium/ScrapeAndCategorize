@@ -1,2 +1,4 @@
+ss://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#MD🇲🇩
 ss://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#MD🇲🇩
 vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&encryption=none&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#MD🇲🇩

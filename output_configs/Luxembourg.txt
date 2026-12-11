@@ -1,2 +1,1 @@
-ss://7f2f9402-2d4d-485f-872a-381a6ef28d57@subgift3.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4&flow=xtls-rprx-vision&host=subgift3.gcorecdn.com&path=%2Ft.me-SubGift&security=tls&sni=subgift3.gcorecdn.com&type=ws#LU🇱🇺
-vless://7f2f9402-2d4d-485f-872a-381a6ef28d57@subgift3.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4&flow=xtls-rprx-vision&host=subgift3.gcorecdn.com&path=%2Ft.me-SubGift&security=tls&sni=subgift3.gcorecdn.com&type=ws#LU🇱🇺
+trojan://UX82473651@loving-elf.otter826.click:443?mux=1&allowInsecure=1&sni=loving-elf.otter826.click#LU🇱🇺
