@@ -1,1 +1,1 @@
-trojan://UX82473651@loving-elf.otter826.click:443?mux=1&allowInsecure=1&sni=loving-elf.otter826.click#LU🇱🇺
+trojan://UX82473651@85.234.79.159:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=loving-elf.otter826.click#LU🇱🇺

@@ -1,0 +1,2 @@
+ss://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&encryption=none&type=tcp#REALITY|AL🇦🇱
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&encryption=none&type=tcp#REALITY|AL🇦🇱
