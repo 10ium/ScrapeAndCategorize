@@ -1,4 +1,5 @@
-ss://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#REALITY|MD🇲🇩
+ss://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#MD🇲🇩
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#MD%F0%9F%87%B2%F0%9F%87%A9+%7C+158.173.196.73-19999+%7C+89.75ms
 ss://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?mode=gun&security=reality&encryption=none&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&fp=firefox&type=grpc&serviceName=grpc&sni=www.nespresso.com&sid=8f6b499e#REALITY|MD🇲🇩
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#REALITY|MD🇲🇩
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#MD🇲🇩
 vless://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?mode=gun&security=reality&encryption=none&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&fp=firefox&type=grpc&serviceName=grpc&sni=www.nespresso.com&sid=8f6b499e#REALITY|MD🇲🇩
