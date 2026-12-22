@@ -1,8 +1,7 @@
-ss://5c040f1d45db43bd8d46e4950e433735@82.40.51.17:1270#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+82.40.51.17-1270+%7C+168.28ms
-ss://5c040f1d45db43bd8d46e4950e433735@82.40.51.6:11371#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+82.40.51.6-11371+%7C+169.17ms
-ss://5c040f1d45db43bd8d46e4950e433735@84.75.165.24:11371#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+84.75.165.24-11371+%7C+172.15ms
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.40.51.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#REALITY|NO🇳🇴
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.40.51.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|NO🇳🇴
+ss://5c040f1d45db43bd8d46e4950e433735@82.40.51.17:1270#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+82.40.51.17-1270+%7C+130.18ms
+ss://5c040f1d45db43bd8d46e4950e433735@82.40.51.6:11371#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+82.40.51.6-11371+%7C+138.85ms
+ss://5c040f1d45db43bd8d46e4950e433735@84.75.165.24:11371#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+84.75.165.24-11371+%7C+130.93ms
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@84.75.165.25:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|NO🇳🇴
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ==@185.213.23.63:990#%F0%9F%87%B3%F0%9F%87%B4NO-185.213.23.63-0161
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.40.51.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#REALITY|NO🇳🇴
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.40.51.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|NO🇳🇴
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.40.51.18:19999#NO%F0%9F%87%B3%F0%9F%87%B4+%7C+82.40.51.18-19999+%7C+134.93ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@84.75.165.25:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|NO🇳🇴
