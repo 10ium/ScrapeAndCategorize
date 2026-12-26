@@ -1,12 +1,4 @@
-ss://5c040f1d45db43bd8d46e4950e433735@154.47.19.226:11371#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+154.47.19.226-11371+%7C+130.96ms
-ss://5c040f1d45db43bd8d46e4950e433735@154.47.19.44:1270#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+154.47.19.44-1270+%7C+131.9ms
-ss://5c040f1d45db43bd8d46e4950e433735@31.77.117.17:1270#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+31.77.117.17-1270+%7C+133.08ms
-ss://5c040f1d45db43bd8d46e4950e433735@95.177.87.46:1270#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+95.177.87.46-1270+%7C+137.21ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+152.53.1.57-8388+%7C+125.49ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+152.53.1.57-8388+%7C+130.94ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND03@154.47.19.45:19999#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+154.47.19.45-19999+%7C+124.4ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@154.47.19.33:19999#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+154.47.19.33-19999+%7C+127.2ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@154.47.19.45:19999#AT%F0%9F%87%A6%F0%9F%87%B9+%7C+154.47.19.45-19999+%7C+128.96ms
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.44:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|AT🇦🇹
 ss://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.89.105.218:443?encryption=none&flow=xtls-rprx-vision&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&security=reality&sid=449f801b009f33f4&sni=e293c7t.us3.h1clayd.click&type=tcp&fp=chrome#REALITY|AT🇦🇹
-trojan://600421cf-11d7-429f-a65b-c30397f1bc03@86.106.119.23:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=gr.freeguard.org#AT🇦🇹
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.44:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#REALITY|AT🇦🇹
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.89.105.218:443?encryption=none&flow=xtls-rprx-vision&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&security=reality&sid=449f801b009f33f4&sni=e293c7t.us3.h1clayd.click&type=tcp&fp=chrome#REALITY|AT🇦🇹
