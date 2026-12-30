@@ -1,13 +1,9 @@
-ss://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#REALITY|SC🇸🇨
 ss://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#REALITY|SC🇸🇨
 ss://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#SC🇸🇨
 ss://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=packet-up&path=%2Fconnect&security=tls&sni=de1.relaysurf.icu&type=xhttp#SC🇸🇨
-ss://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&mode=packet-up&path=%2Fconnect&security=tls&sni=de2.relayhub.icu&type=xhttp#SC🇸🇨
+ss://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=de5.omgcloud.ru#SC🇸🇨
 trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#SC🇸🇨
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#SC🇸🇨
-trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#SC🇸🇨
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#REALITY|SC🇸🇨
 vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#REALITY|SC🇸🇨
 vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?mode=auto&path=%2Fes%2F%3F%40MARAMBASHI&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0#SC🇸🇨
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=packet-up&path=%2Fconnect&security=tls&sni=de1.relaysurf.icu&type=xhttp#SC🇸🇨
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&mode=packet-up&path=%2Fconnect&security=tls&sni=de2.relayhub.icu&type=xhttp#SC🇸🇨
+vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=de5.omgcloud.ru#SC🇸🇨
