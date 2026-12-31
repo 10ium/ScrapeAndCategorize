@@ -1,7 +1,5 @@
 ss://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#REALITY|RS🇷🇸
-ss://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#REALITY|RS🇷🇸
-ss://5c040f1d45db43bd8d46e4950e433735@87.86.210.17:1270#RS%F0%9F%87%B7%F0%9F%87%B8+%7C+87.86.210.17-1270+%7C+120.57ms
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|RS🇷🇸
+ss://5c040f1d45db43bd8d46e4950e433735@87.86.210.17:1270#RS%F0%9F%87%B7%F0%9F%87%B8+%7C+87.86.210.17-1270+%7C+147.08ms
+ss://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#RS🇷🇸
 vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#REALITY|RS🇷🇸
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#REALITY|RS🇷🇸
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|RS🇷🇸
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#RS🇷🇸
