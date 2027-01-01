@@ -1,4 +1,4 @@
-ss://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#BY🇧🇾
 ss://acbabca-acab-bcaa-abdc-bbccaabaccab@127.0.0.1:8080?security=tls&type=tcp#👨🏻‍💻%20DEVELOPED-BY%20@YEBEKHE
-vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#BY🇧🇾
+ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@82.27.77.198:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921#REALITY|BY🇧🇾
 vless://acbabca-acab-bcaa-abdc-bbccaabaccab@127.0.0.1:8080?security=tls&type=tcp#👨🏻‍💻%20DEVELOPED-BY%20@YEBEKHE
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@82.27.77.198:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921#REALITY|BY🇧🇾
