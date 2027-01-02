@@ -1,2 +1,2 @@
-ss://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#AM🇦🇲
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#AM🇦🇲
+ss://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&fp=firefox&type=tcp&sni=www.cooolbox.bg&sid=44087498a48b1bce#REALITY|AM🇦🇲
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&fp=firefox&type=tcp&sni=www.cooolbox.bg&sid=44087498a48b1bce#REALITY|AM🇦🇲
